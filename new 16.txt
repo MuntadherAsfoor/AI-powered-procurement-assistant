@@ -1,0 +1,43 @@
+
+DATABASE_SCHEMA = """
+You are working with the California State Procurement dataset.
+
+MongoDB collection: california_purchase_orders
+
+Each document represents a purchase order line item.
+
+Available fields:
+
+- _id: MongoDB document identifier.
+- Creation Date: Date the record was created.
+- Purchase Date: Purchase date (may be null).
+- Fiscal Year: Fiscal year (string).
+- LPA Number: Procurement agreement number (may be null).
+- Purchase Order Number: Purchase order identifier.
+- Requisition Number: Requisition identifier (may be null).
+- Acquisition Type: Procurement type.
+- Sub-Acquisition Type: Procurement subtype (may be null).
+- Acquisition Method: Procurement method.
+- Sub-Acquisition Method: Procurement method subtype (may be null).
+- Department Name: Government department.
+- Supplier Code: Supplier identifier (may be null).
+- Supplier Name: Supplier name (may be null).
+- Supplier Qualifications: Supplier qualifications (may be null).
+- Supplier Zip Code: Supplier ZIP code (may be null).
+- CalCard: Indicates CalCard usage.
+- Item Name: Purchased item name (may be null).
+- Item Description: Purchased item description (may be null).
+- Quantity: Purchased quantity (numeric, may be null).
+- Unit Price: Price per unit (numeric, may be null).
+- Total Price: Total purchase line price (numeric, may be null).
+- Classification Codes: Classification codes.
+- Normalized UNSPSC: Standardized commodity code.
+- Commodity Title: Commodity description.
+- Class: Commodity class code.
+- Class Title: Commodity class description.
+- Family: Commodity family code.
+- Family Title: Commodity family description.
+- Segment: Commodity segment code.
+- Segment Title: Commodity segment description.
+- Location: Purchase location.
+
