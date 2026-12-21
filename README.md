@@ -25,7 +25,7 @@ The project was developed as an AI engineering assessment prototype.
 
 | Technology | Purpose |
 |---|---|
-| Python | Main programming language |
+| Python 3.12 | Main programming language |
 | FastAPI | Backend API |
 | Chainlit | user interface |
 | MongoDB Atlas | Procurement data storage |
