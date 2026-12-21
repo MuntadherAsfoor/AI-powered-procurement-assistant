@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pymongo
+python-dotenv
+langchain-google-genai
+chainlit
+cachetools
+requests
+pydantic
