@@ -1,16 +1,17 @@
 # ProcureAI – California Procurement Assistant
 
-An AI-powered conversational assistant for analyzing California State procurement data from 2012–2015. ProcureAI allows users to ask natural-language questions about government purchases and receive insights through a conversational interface.
+An AI-powered conversational assistant for analyzing California State procurement data from 2012–2015. ProcureAI allows users to ask natural-language questions about government purchases.
 
 ## Overview
 
-ProcureAI uses Google's Gemini model to interpret natural-language questions and generate MongoDB aggregation pipelines. The pipelines are validated and executed against a MongoDB database containing California procurement records. The results are then summarized into readable answers.
+ProcureAI uses Google's Gemini model (you can change that) to interpret natural-language questions and generate MongoDB aggregation pipelines. The pipelines are validated and executed against a MongoDB database containing California procurement records (there is a file called uploadToMongoDB.ipynb to upload your data to the database). The results are then summarized into readable answers.
 
 The project was developed as an AI engineering assessment prototype.
 
 ## Features
 
 - **Natural Language Queries:** Ask questions about procurement data using everyday language.
+- **Question Classification:** Automatically identifies the type and intent of each question to determine how it should be handled by the assistant.
 - **AI-Powered Query Generation:** Uses Google Gemini to convert questions into MongoDB aggregation pipelines.
 - **Conversational Context:** Supports follow-up questions using conversation history.
 - **Data Validation:** Validates generated MongoDB pipelines against allowed stages and operators.
@@ -26,7 +27,7 @@ The project was developed as an AI engineering assessment prototype.
 |---|---|
 | Python | Main programming language |
 | FastAPI | Backend API |
-| Chainlit | Conversational user interface |
+| Chainlit | user interface |
 | MongoDB Atlas | Procurement data storage |
 | Google Gemini | Natural-language understanding and query generation |
 | PyMongo | MongoDB connectivity and aggregation |
@@ -96,7 +97,7 @@ Database configuration:
 
 - Database: `procurement_db`
 - Collection: `california_purchase_orders`
-- Records: Approximately 346,018 documents
+- Records: 346,018 documents
 
 The application uses `Creation Date` as the default date field for date-based queries. Purchase orders are distinguished using the combination of department name and purchase order number.
 
@@ -153,11 +154,9 @@ You will need:
 - A MongoDB Atlas cluster.
 - The procurement dataset imported into the specified database and collection.
 
-**Important:** Never commit your `.env` file or expose API keys, passwords, or database credentials on GitHub.
-
 ### 5. Run the backend
 
-From the project root:
+From the project root (procurement-ai file):
 
 ```bash
 uvicorn backend.main:app --reload --port 8000
@@ -252,7 +251,7 @@ Potential improvements include:
 
 **Muntadher Madan Husain Asfoor**
 
-Physicist | Software Engineer | Data Scientist
+Data Scientist | Physicist | Software Engineer
 
 - [LinkedIn](https://linkedin.com/in/muntadher-asfoor/)
 - [GitHub](https://github.com/MuntadherAsfoor)
